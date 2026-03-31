@@ -1,5 +1,17 @@
 const API_URL = 'http://localhost:5000/api/analyze';
 
+export const fetchHistory = async () => {
+    const response = await fetch(`${API_URL}/history`);
+    if (!response.ok) throw new Error('Failed to fetch history');
+    return response.json();
+};
+
+export const deleteHistoryItem = async (id) => {
+    const response = await fetch(`${API_URL}/history/${id}`, { method: 'DELETE' });
+    if (!response.ok) throw new Error('Failed to delete item');
+    return response.json();
+};
+
 export const analyzeThreat = async (type, input, imageBase64 = null, imageMime = null) => {
     try {
         const payload = { type, input };
