@@ -95,7 +95,7 @@ Watch the full demo (under 3 minutes):
 
 ```bash
 # 1. Clone the repository
-git clone <your-repo-link>
+git clone https://github.com/nihalnayattil/ai-scam-detector.git
 
 # 2. Go to project folder
 cd deepshield-ai
