@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="extension-header">
+        <div class="logo">🛡️ DeepShield AI</div>
+    </div>
+    <div class="container">
+        <button id="scanUrlBtn" class="btn primary">Scan Current URL</button>
+        <button id="scanSelectionBtn" class="btn secondary">Scan Selected Text</button>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div><br/>
+            Scanning threat...
+        </div>
+
+        <div id="result" class="hidden">
+            <div id="riskBadge" class="badge"></div>
+            <div class="score">Trust Score: <span id="trustScore"></span>/100</div>
+            <p id="explanation"></p>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

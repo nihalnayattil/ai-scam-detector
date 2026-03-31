@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "DeepShield AI - Threat Detector",
+  "version": "1.0.0",
+  "description": "AI-powered real-time detection of phishing URLs, scams, and deceptive content.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "../assets/logo.png",
+      "48": "../assets/logo.png",
+      "128": "../assets/logo.png"
+    }
+  },
+  "icons": {
+    "16": "../assets/logo.png",
+    "48": "../assets/logo.png",
+    "128": "../assets/logo.png"
+  }
+}

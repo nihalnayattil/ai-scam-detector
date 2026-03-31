@@ -1,0 +1,99 @@
+body {
+    width: 320px;
+    font-family: 'Inter', sans-serif;
+    background: #030b14;
+    color: #e8f4ff;
+    margin: 0;
+    padding: 0;
+}
+
+.extension-header {
+    background: #060f1e;
+    padding: 16px;
+    border-bottom: 1px solid rgba(0, 245, 255, 0.2);
+    text-align: center;
+}
+
+.logo {
+    font-size: 16px;
+    font-weight: bold;
+    color: #00f5ff;
+}
+
+.container {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, #00f5ff, #7c3aed);
+    color: #fff;
+}
+
+.btn.primary:hover {
+    box-shadow: 0 0 15px rgba(0,245,255,0.4);
+}
+
+.btn.secondary {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #fff;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#loading {
+    text-align: center;
+    color: #7c3aed;
+    font-size: 12px;
+    padding: 20px;
+}
+
+#result {
+    background: rgba(255,255,255,0.05);
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 10px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge.safe { background: rgba(0,255,136,0.1); color: #00ff88; border: 1px solid #00ff88; }
+.badge.suspicious { background: rgba(255,211,42,0.1); color: #ffd32a; border: 1px solid #ffd32a; }
+.badge.dangerous { background: rgba(255,71,87,0.1); color: #ff4757; border: 1px solid #ff4757; }
+.badge.error { background: rgba(255,255,255,0.1); color: #fff; }
+
+.score {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#explanation {
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: rgba(232,244,255,0.7);
+}
